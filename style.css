@@ -10,11 +10,13 @@ body {
 }
 header {
     background-color: #fffefe;
-    color: white;
-    padding: 15px 40px;
+    color: #123b65;
     display: flex;
-    justify-content: space-between;
-    align-items: center;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 100%;
+    font-size: 27px;
+    font-weight: bolder;
     position: sticky;
     top: 0;
 }
@@ -31,7 +33,7 @@ header a {
     font-size: 30px;
     font-weight: bolder;
 }
-header a:hover {
+a:hover {
     background-color: #99aad8;
 }
 main {
