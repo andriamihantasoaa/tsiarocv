@@ -17,7 +17,6 @@ header {
     align-items: center;
     position: sticky;
     top: 0;
-    z-index: 10;
 }
 header a {
     color: #123b65;
@@ -36,9 +35,9 @@ header a:hover {
     background-color: #99aad8;
 }
 main {
-    max-width:1000px;
-    margin: 30px auto;
-    padding: 0 20px;
+    width:90%;
+    margin:auto;
+    padding:20px;
 }
 h1{
     color: #123b65;
