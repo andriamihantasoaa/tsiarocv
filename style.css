@@ -9,7 +9,16 @@ body {
     line-height: 1.6;
 }
 header {
-
+    background-color: #fffefe;
+    color: #123b65;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 100%;
+    font-size: 27px;
+    font-weight: bolder;
+    position: sticky;
+    top: 0;
 }
 header a {
     color: #123b65;
@@ -26,16 +35,6 @@ header a {
 }
 a:hover {
     background-color: #99aad8;
-    background-color: #fffefe;
-    color: #123b65;
-    display: flex;
-    justify-content: flex-start;
-    align-items: flex-start;
-    width: 100%;
-    font-size: 27px;
-    font-weight: bolder;
-    position: sticky;
-    top: 0;
 }
 main {
     width:90%;
